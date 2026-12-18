@@ -1,0 +1,11 @@
+{
+  "scenario": "Synthetic Media Detector Guide — fictional demo (2026-12-18)",
+  "values": {
+    "provenance": 2,
+    "source_trace": 3,
+    "av_consistency": 4,
+    "metadata": 3,
+    "corroboration": 4,
+    "manipulation_signs": 2
+  }
+}
